@@ -1,0 +1,6 @@
+DAX FORMULAS:
+
+Average of Recency = AVERAGE('RFM_Segmentation'[R])
+Average of Frequency = AVERAGE('RFM_Segmentation'[F]) 
+Average of Monetary = AVERAGE('RFM_Segmentation'[M]) 
+Total number of customers = COUNTROWS('RFM_Segmentation')
